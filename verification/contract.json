@@ -1,0 +1,8 @@
+{
+  "scope": "固定容量的唯一正整数错误码注册表，拒绝冲突且保留已有名称。",
+  "domain": "为 1..8 的任一预置码注册 0..9 的候选码。",
+  "mutant": [
+    "    if id <= 0 || name.len == 0 || name.len > 80 || r.n == 64 || lookup(r, id).len != 0 { return false; }",
+    "    if id < 0 || name.len == 0 || name.len > 80 || r.n == 64 || lookup(r, id).len != 0 { return false; }"
+  ]
+}
