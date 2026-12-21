@@ -2,6 +2,12 @@
 
 All notable changes to `k-error-codes` follow [SemVer 2.0.0](https://semver.org/) and the K ecosystem versioning policy.
 
+## [0.3.0] - 2026-12-21
+
+### Added
+- Completed the `error_codes` API with `contains`, `lookup_id`, `unregister`, `count`, and `clear`.
+- Expanded E2E tests and verification model coverage for registry lookup, removal, and reset.
+
 ## [0.2.2] - 2026-12-21
 
 ### Performance & Verification

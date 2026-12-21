@@ -3,8 +3,13 @@
 建议导入名为 `error_codes`。以下为讨论用伪签名，未承诺 K ABI。
 
 ```text
-register_code(input, options) -> Result
-codes_diagnostic(error) -> Diagnostic
+register_code(registry, id, name) -> bool
+unregister(registry, id) -> bool
+contains(registry, id) -> bool
+lookup(registry, id) -> const u8[:]
+lookup_id(registry, name) -> i64
+count(registry) -> i64
+clear(registry)
 ```
 
 | 契约 | 含义 |
