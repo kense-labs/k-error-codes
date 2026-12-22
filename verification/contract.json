@@ -2,7 +2,14 @@
   "scope": "固定容量的唯一正整数错误码注册表，拒绝冲突且保留已有名称。",
   "domain": "为 1..8 的任一预置码注册 0..9 的候选码。",
   "mutant": [
-    "    if id <= 0 || name.len == 0 || name.len > 80 || r.n == 64 || lookup(r, id).len != 0 { return false; }",
-    "    if id < 0 || name.len == 0 || name.len > 80 || r.n == 64 || lookup(r, id).len != 0 { return false; }"
-  ]
+    "if id <= 0 || name.len == 0 || name.len > 80 || r.n >= 64 || contains(r, id) { return false; }",
+    "if id < 0 || name.len == 0 || name.len > 80 || r.n >= 64 || contains(r, id) { return false; }"
+  ],
+  "verifiedBounds": {
+    "full": 82,
+    "prefix": 81,
+    "previousFull": 80,
+    "previousSource": "47ee77ed12a549ad33cf1e579ed40360432e595f",
+    "preservedRowsSha256": "7d72d27ae80f898f978416b436c23c6b4f9f8873ba5298ccb5d26bb780e73534"
+  }
 }
